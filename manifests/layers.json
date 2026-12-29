@@ -1,0 +1,254 @@
+{
+  "visium_cytAssist_four::glioblastoma": [
+    "counts",
+    5756
+  ],
+  "visium_cytAssist_four::breast_cancer": [
+    "counts",
+    4169
+  ],
+  "GSE289326::GSM8789215_HCC22-088-P6-S1": [
+    "rna_counts",
+    196
+  ],
+  "GSE304749::A1": [
+    "rna_counts",
+    3218
+  ],
+  "GSE289326::GSM8789210_HCC22-088-P4-S2": [
+    "rna_counts",
+    3646
+  ],
+  "GSE263079::LCMB-tcx": [
+    "rna_counts",
+    14336
+  ],
+  "GSE289326::GSM8789206_HCC22-088-P2-S2": [
+    "rna_counts",
+    3297
+  ],
+  "GSE237183_zenodo8105466::ZH1019T1": [
+    "rna_counts",
+    1108
+  ],
+  "GSE263079::nAD1-fcx": [
+    "rna_counts",
+    13866
+  ],
+  "visium_cytAssist_four::tonsil_add": [
+    "counts",
+    4908
+  ],
+  "GSE263079::LCMB-fcx": [
+    "rna_counts",
+    14336
+  ],
+  "GSE308167_human::GSM9239734": [
+    "rna_counts",
+    1989
+  ],
+  "GSE278662::N126": [
+    "rna_counts",
+    3765
+  ],
+  "GSE263079::nAD2-fcx": [
+    "rna_counts",
+    7441
+  ],
+  "GSE289326::GSM8789205_HCC22-088-P2-S1": [
+    "rna_counts",
+    1192
+  ],
+  "GSE308167_human::GSM9239732": [
+    "rna_counts",
+    2189
+  ],
+  "GSE237183_zenodo8105466::ZH916T1": [
+    "rna_counts",
+    2553
+  ],
+  "GSE322883::T06": [
+    "rna_counts",
+    674
+  ],
+  "GSE237183_zenodo8105466::ZH1007inf": [
+    "rna_counts",
+    1418
+  ],
+  "GSE237183_zenodo8105466::ZH916inf": [
+    "rna_counts",
+    1183
+  ],
+  "GSE289326::GSM8789204_HCC22-088-P1-S2": [
+    "rna_counts",
+    3699
+  ],
+  "GSE237183_zenodo8105466::ZH881inf": [
+    "rna_counts",
+    1047
+  ],
+  "GSE308167_human::GSM9239733": [
+    "rna_counts",
+    1843
+  ],
+  "visium_cytAssist_four::tonsil": [
+    "counts",
+    4194
+  ],
+  "GSE237183_zenodo8105466::ZH1019inf": [
+    "rna_counts",
+    1635
+  ],
+  "GSE289326::GSM8789207_HCC22-088-P3-S1_A": [
+    "rna_counts",
+    357
+  ],
+  "Duchini_Xenium_COMET_HE::core01_hcc": [
+    "rna_counts",
+    8290
+  ],
+  "GSE289326::GSM8789209_HCC22-088-P4-S1": [
+    "rna_counts",
+    290
+  ],
+  "GSE237183_zenodo8105466::ZH1007nec": [
+    "rna_counts",
+    952
+  ],
+  "GSE263079::nAD3-tcx": [
+    "rna_counts",
+    14336
+  ],
+  "GSE289326::GSM8789208_HCC22-088-P3-S2": [
+    "rna_counts",
+    3185
+  ],
+  "GSE322883::T01": [
+    "rna_counts",
+    916
+  ],
+  "GSE263079::nAD1-hipp": [
+    "rna_counts",
+    10003
+  ],
+  "GSE289326::GSM8789212_HCC22-088-P5-S1": [
+    "rna_counts",
+    740
+  ],
+  "GSE263079::nAD3-fcx": [
+    "rna_counts",
+    14336
+  ],
+  "GSE263079::nAD1-pcx": [
+    "rna_counts",
+    13299
+  ],
+  "Duchini_Xenium_COMET_HE::core02_non_tumour": [
+    "rna_counts",
+    5585
+  ],
+  "GSE278662::Sah73": [
+    "rna_counts",
+    3243
+  ],
+  "GSE263079::LCMB-hipp": [
+    "rna_counts",
+    14336
+  ],
+  "GSE278662::Sah80": [
+    "rna_counts",
+    3296
+  ],
+  "Duchini_Xenium_COMET_HE::core03_tonsil": [
+    "rna_counts",
+    25469
+  ],
+  "GSE263079::nAD3-pcx": [
+    "rna_counts",
+    14336
+  ],
+  "GSE289326::GSM8789214_HCC22-088-P5-S2_F_rep": [
+    "rna_counts",
+    3079
+  ],
+  "GSE263079::LCMB-pcx": [
+    "rna_counts",
+    14336
+  ],
+  "GSE289326::GSM8789211_HCC22-088-P4-S2_1i_rep": [
+    "rna_counts",
+    892
+  ],
+  "GSE263079::nAD1-tcx": [
+    "rna_counts",
+    13670
+  ],
+  "GSE304749::B1": [
+    "rna_counts",
+    3204
+  ],
+  "GSE263079::nAD3-hipp": [
+    "rna_counts",
+    14336
+  ],
+  "GSE278662::N123": [
+    "rna_counts",
+    2939
+  ],
+  "GSE304749::D1": [
+    "rna_counts",
+    2665
+  ],
+  "GSE289326::GSM8789213_HCC22-088-P5-S2": [
+    "rna_counts",
+    2156
+  ],
+  "GSE263079::nAD2-hipp": [
+    "rna_counts",
+    10764
+  ],
+  "GSE322883::T04": [
+    "rna_counts",
+    782
+  ],
+  "GSE237183_zenodo8105466::ZH881T1": [
+    "rna_counts",
+    2785
+  ],
+  "GSE289326::GSM8789216_HCC22-088-P6-S2_D": [
+    "rna_counts",
+    3956
+  ],
+  "Duchini_Xenium_COMET_HE::core04_hca": [
+    "rna_counts",
+    6732
+  ],
+  "GSE237183_zenodo8105466::ZH8811Bbulk": [
+    "rna_counts",
+    2525
+  ],
+  "GSE263079::nAD2-tcx": [
+    "rna_counts",
+    14108
+  ],
+  "GSE263079::nAD2-pcx": [
+    "rna_counts",
+    9564
+  ],
+  "GSE198353::spleen_rep_1": [
+    "counts",
+    2653
+  ],
+  "GSE198353::spleen_rep_2": [
+    "counts",
+    2768
+  ],
+  "GSE263333::ME13_20um": [
+    "counts",
+    2497
+  ],
+  "GSE263333::5M_20um": [
+    "counts",
+    10000
+  ]
+}

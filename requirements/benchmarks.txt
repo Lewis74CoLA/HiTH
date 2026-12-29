@@ -1,0 +1,6 @@
+anndata==0.12.6
+scanpy==1.11.5
+scikit-misc==0.5.2
+einops
+pyyaml
+opencv-python-headless

@@ -1,0 +1,190 @@
+dataset	section_id	coordinate_frame	safe_view	physical_scale_status	scale_id	source_crop_px	scale_um_if_verified	padding_policy
+Duchini_Xenium_COMET_HE	core01_hcc	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S1	63	12.74423	constant white RGB
+Duchini_Xenium_COMET_HE	core01_hcc	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S2	188	38.232691	constant white RGB
+Duchini_Xenium_COMET_HE	core01_hcc	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S3	627	127.442303	constant white RGB
+Duchini_Xenium_COMET_HE	core02_non_tumour	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S1	89	18.087547	constant white RGB
+Duchini_Xenium_COMET_HE	core02_non_tumour	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S2	267	54.262641	constant white RGB
+Duchini_Xenium_COMET_HE	core02_non_tumour	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S3	890	180.875471	constant white RGB
+Duchini_Xenium_COMET_HE	core03_tonsil	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S1	51	10.393181	constant white RGB
+Duchini_Xenium_COMET_HE	core03_tonsil	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S2	153	31.179544	constant white RGB
+Duchini_Xenium_COMET_HE	core03_tonsil	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S3	512	103.931812	constant white RGB
+Duchini_Xenium_COMET_HE	core04_hca	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S1	65	13.256689	constant white RGB
+Duchini_Xenium_COMET_HE	core04_hca	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S2	196	39.770068	constant white RGB
+Duchini_Xenium_COMET_HE	core04_hca	H&E OME-Zarr level-0 pixels	independent H&E only; COMET image forbidden	ABSOLUTE_VERIFIED_CELL_AREA_AND_HE_MPP	S3	653	132.566892	constant white RGB
+GSE237183_zenodo8105466	ZH1007inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	169		constant black RGB
+GSE237183_zenodo8105466	ZH1007inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	506		constant black RGB
+GSE237183_zenodo8105466	ZH1007inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1685		constant black RGB
+GSE237183_zenodo8105466	ZH1007nec	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH1007nec	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	505		constant black RGB
+GSE237183_zenodo8105466	ZH1007nec	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1682		constant black RGB
+GSE237183_zenodo8105466	ZH1019T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH1019T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	504		constant black RGB
+GSE237183_zenodo8105466	ZH1019T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1679		constant black RGB
+GSE237183_zenodo8105466	ZH1019inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH1019inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	505		constant black RGB
+GSE237183_zenodo8105466	ZH1019inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1682		constant black RGB
+GSE237183_zenodo8105466	ZH8811Bbulk	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH8811Bbulk	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	504		constant black RGB
+GSE237183_zenodo8105466	ZH8811Bbulk	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1679		constant black RGB
+GSE237183_zenodo8105466	ZH881T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH881T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	504		constant black RGB
+GSE237183_zenodo8105466	ZH881T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1680		constant black RGB
+GSE237183_zenodo8105466	ZH881inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH881inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	505		constant black RGB
+GSE237183_zenodo8105466	ZH881inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1683		constant black RGB
+GSE237183_zenodo8105466	ZH916T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH916T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	505		constant black RGB
+GSE237183_zenodo8105466	ZH916T1	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1683		constant black RGB
+GSE237183_zenodo8105466	ZH916inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S1	168		constant black RGB
+GSE237183_zenodo8105466	ZH916inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S2	505		constant black RGB
+GSE237183_zenodo8105466	ZH916inf	formal full-resolution H&E pixels	independent H&E	RELATIVE_SCALE_ONLY	S3	1683		constant black RGB
+GSE263079	LCMB-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	11	82.5	constant black RGB
+GSE263079	LCMB-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	34	247.5	constant black RGB
+GSE263079	LCMB-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	113	825.0	constant black RGB
+GSE263079	LCMB-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	13	82.5	constant black RGB
+GSE263079	LCMB-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	38	247.5	constant black RGB
+GSE263079	LCMB-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	127	825.0	constant black RGB
+GSE263079	LCMB-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	LCMB-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	35	247.5	constant black RGB
+GSE263079	LCMB-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	118	825.0	constant black RGB
+GSE263079	LCMB-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	LCMB-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	35	247.5	constant black RGB
+GSE263079	LCMB-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	117	825.0	constant black RGB
+GSE263079	nAD1-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD1-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	37	247.5	constant black RGB
+GSE263079	nAD1-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	123	825.0	constant black RGB
+GSE263079	nAD1-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	14	82.5	constant black RGB
+GSE263079	nAD1-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	41	247.5	constant black RGB
+GSE263079	nAD1-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	136	825.0	constant black RGB
+GSE263079	nAD1-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD1-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	36	247.5	constant black RGB
+GSE263079	nAD1-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	121	825.0	constant black RGB
+GSE263079	nAD1-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD1-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	35	247.5	constant black RGB
+GSE263079	nAD1-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	116	825.0	constant black RGB
+GSE263079	nAD2-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	11	82.5	constant black RGB
+GSE263079	nAD2-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	34	247.5	constant black RGB
+GSE263079	nAD2-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	112	825.0	constant black RGB
+GSE263079	nAD2-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD2-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	37	247.5	constant black RGB
+GSE263079	nAD2-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	124	825.0	constant black RGB
+GSE263079	nAD2-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	13	82.5	constant black RGB
+GSE263079	nAD2-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	38	247.5	constant black RGB
+GSE263079	nAD2-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	127	825.0	constant black RGB
+GSE263079	nAD2-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD2-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	36	247.5	constant black RGB
+GSE263079	nAD2-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	119	825.0	constant black RGB
+GSE263079	nAD3-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD3-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	35	247.5	constant black RGB
+GSE263079	nAD3-fcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	116	825.0	constant black RGB
+GSE263079	nAD3-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD3-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	36	247.5	constant black RGB
+GSE263079	nAD3-hipp	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	120	825.0	constant black RGB
+GSE263079	nAD3-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	12	82.5	constant black RGB
+GSE263079	nAD3-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	36	247.5	constant black RGB
+GSE263079	nAD3-pcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	120	825.0	constant black RGB
+GSE263079	nAD3-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	13	82.5	constant black RGB
+GSE263079	nAD3-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	38	247.5	constant black RGB
+GSE263079	nAD3-tcx	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	126	825.0	constant black RGB
+GSE278662	N123	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S1	26		constant white RGB
+GSE278662	N123	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S2	77		constant white RGB
+GSE278662	N123	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S3	258		constant white RGB
+GSE278662	N126	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S1	27		constant white RGB
+GSE278662	N126	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S2	80		constant white RGB
+GSE278662	N126	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S3	268		constant white RGB
+GSE278662	Sah73	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S1	23		constant white RGB
+GSE278662	Sah73	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S2	68		constant white RGB
+GSE278662	Sah73	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S3	226		constant white RGB
+GSE278662	Sah80	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S1	29		constant white RGB
+GSE278662	Sah80	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S2	86		constant white RGB
+GSE278662	Sah80	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_ONLY	S3	287		constant white RGB
+GSE289326	GSM8789204_HCC22-088-P1-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	12		constant white RGB
+GSE289326	GSM8789204_HCC22-088-P1-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	36		constant white RGB
+GSE289326	GSM8789204_HCC22-088-P1-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	119		constant white RGB
+GSE289326	GSM8789205_HCC22-088-P2-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	22		constant white RGB
+GSE289326	GSM8789205_HCC22-088-P2-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	67		constant white RGB
+GSE289326	GSM8789205_HCC22-088-P2-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	224		constant white RGB
+GSE289326	GSM8789206_HCC22-088-P2-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	11		constant white RGB
+GSE289326	GSM8789206_HCC22-088-P2-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	32		constant white RGB
+GSE289326	GSM8789206_HCC22-088-P2-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	108		constant white RGB
+GSE289326	GSM8789207_HCC22-088-P3-S1_A	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	70		constant white RGB
+GSE289326	GSM8789207_HCC22-088-P3-S1_A	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	211		constant white RGB
+GSE289326	GSM8789207_HCC22-088-P3-S1_A	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	703		constant white RGB
+GSE289326	GSM8789208_HCC22-088-P3-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	9		constant white RGB
+GSE289326	GSM8789208_HCC22-088-P3-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	26		constant white RGB
+GSE289326	GSM8789208_HCC22-088-P3-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	86		constant white RGB
+GSE289326	GSM8789209_HCC22-088-P4-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	21		constant white RGB
+GSE289326	GSM8789209_HCC22-088-P4-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	64		constant white RGB
+GSE289326	GSM8789209_HCC22-088-P4-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	214		constant white RGB
+GSE289326	GSM8789210_HCC22-088-P4-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	9		constant white RGB
+GSE289326	GSM8789210_HCC22-088-P4-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	26		constant white RGB
+GSE289326	GSM8789210_HCC22-088-P4-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	88		constant white RGB
+GSE289326	GSM8789211_HCC22-088-P4-S2_1i_rep	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	10		constant white RGB
+GSE289326	GSM8789211_HCC22-088-P4-S2_1i_rep	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	31		constant white RGB
+GSE289326	GSM8789211_HCC22-088-P4-S2_1i_rep	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	104		constant white RGB
+GSE289326	GSM8789212_HCC22-088-P5-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	19		constant white RGB
+GSE289326	GSM8789212_HCC22-088-P5-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	58		constant white RGB
+GSE289326	GSM8789212_HCC22-088-P5-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	194		constant white RGB
+GSE289326	GSM8789213_HCC22-088-P5-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	10		constant white RGB
+GSE289326	GSM8789213_HCC22-088-P5-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	29		constant white RGB
+GSE289326	GSM8789213_HCC22-088-P5-S2	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	97		constant white RGB
+GSE289326	GSM8789214_HCC22-088-P5-S2_F_rep	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	15		constant white RGB
+GSE289326	GSM8789214_HCC22-088-P5-S2_F_rep	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	46		constant white RGB
+GSE289326	GSM8789214_HCC22-088-P5-S2_F_rep	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	153		constant white RGB
+GSE289326	GSM8789215_HCC22-088-P6-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	58		constant white RGB
+GSE289326	GSM8789215_HCC22-088-P6-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	173		constant white RGB
+GSE289326	GSM8789215_HCC22-088-P6-S1	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	575		constant white RGB
+GSE289326	GSM8789216_HCC22-088-P6-S2_D	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S1	24		constant white RGB
+GSE289326	GSM8789216_HCC22-088-P6-S2_D	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S2	71		constant white RGB
+GSE289326	GSM8789216_HCC22-088-P6-S2_D	tissue_hires pixels	SAFE_MAIN_VIEW	RELATIVE_SCALE_ONLY	S3	237		constant white RGB
+GSE304749	A1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	22	82.5	constant black RGB
+GSE304749	A1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	66	247.5	constant black RGB
+GSE304749	A1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	219	825.0	constant black RGB
+GSE304749	B1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	23	82.5	constant black RGB
+GSE304749	B1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	68	247.5	constant black RGB
+GSE304749	B1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	227	825.0	constant black RGB
+GSE304749	D1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S1	23	82.5	constant black RGB
+GSE304749	D1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S2	68	247.5	constant black RGB
+GSE304749	D1	tissue_hires pixels	SAFE_MAIN_VIEW	ABSOLUTE_55UM_FROM_FORMAL_PATCH_CONTRACT	S3	226	825.0	constant black RGB
+GSE308167_human	GSM9239732	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S1	121	75.0	constant black RGB
+GSE308167_human	GSM9239732	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S2	362	225.0	constant black RGB
+GSE308167_human	GSM9239732	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S3	1207	750.0	constant black RGB
+GSE308167_human	GSM9239733	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S1	57	75.0	constant black RGB
+GSE308167_human	GSM9239733	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S2	171	225.0	constant black RGB
+GSE308167_human	GSM9239733	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S3	570	750.0	constant black RGB
+GSE308167_human	GSM9239734	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S1	66	75.0	constant black RGB
+GSE308167_human	GSM9239734	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S2	198	225.0	constant black RGB
+GSE308167_human	GSM9239734	spatial_brightfield_col_row	SAFE_MAIN_VIEW	ABSOLUTE_SCALE_VERIFIED_FROM_FORMAL_INDEX	S3	660	750.0	constant black RGB
+GSE322883	T01	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S1	209		constant white RGB
+GSE322883	T01	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S2	626		constant white RGB
+GSE322883	T01	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S3	2088		constant white RGB
+GSE322883	T04	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S1	209		constant white RGB
+GSE322883	T04	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S2	627		constant white RGB
+GSE322883	T04	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S3	2090		constant white RGB
+GSE322883	T06	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S1	209		constant white RGB
+GSE322883	T06	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S2	626		constant white RGB
+GSE322883	T06	source full-resolution pixels	SAFE_MAIN_VIEW	NOT_VERIFIED	S3	2088		constant white RGB
+visium_cytAssist_four	breast_cancer	tissue_hires_image pixels [x=column,y=row]	DAPI-only	ABSOLUTE_VERIFIED	S1	28	105.0	reflect
+visium_cytAssist_four	breast_cancer	tissue_hires_image pixels [x=column,y=row]	DAPI-only	ABSOLUTE_VERIFIED	S2	84	315.0	reflect
+visium_cytAssist_four	breast_cancer	tissue_hires_image pixels [x=column,y=row]	DAPI-only	ABSOLUTE_VERIFIED	S3	280	1050.0	reflect
+visium_cytAssist_four	glioblastoma	tissue_hires_image pixels [x=column,y=row]	DAPI-only	RELATIVE_ONLY	S1	20		reflect
+visium_cytAssist_four	glioblastoma	tissue_hires_image pixels [x=column,y=row]	DAPI-only	RELATIVE_ONLY	S2	59		reflect
+visium_cytAssist_four	glioblastoma	tissue_hires_image pixels [x=column,y=row]	DAPI-only	RELATIVE_ONLY	S3	196		reflect
+visium_cytAssist_four	tonsil	tissue_hires_image pixels [x=column,y=row]	histology-RGB	ABSOLUTE_VERIFIED	S1	20	105.0	reflect
+visium_cytAssist_four	tonsil	tissue_hires_image pixels [x=column,y=row]	histology-RGB	ABSOLUTE_VERIFIED	S2	59	315.0	reflect
+visium_cytAssist_four	tonsil	tissue_hires_image pixels [x=column,y=row]	histology-RGB	ABSOLUTE_VERIFIED	S3	196	1050.0	reflect
+visium_cytAssist_four	tonsil_add	tissue_hires_image pixels [x=column,y=row]	histology-RGB	ABSOLUTE_VERIFIED	S1	20	105.0	reflect
+visium_cytAssist_four	tonsil_add	tissue_hires_image pixels [x=column,y=row]	histology-RGB	ABSOLUTE_VERIFIED	S2	61	315.0	reflect
+visium_cytAssist_four	tonsil_add	tissue_hires_image pixels [x=column,y=row]	histology-RGB	ABSOLUTE_VERIFIED	S3	203	1050.0	reflect
+GSE198353	spleen_rep_1	registered pixels	registered	RELATIVE_ONLY	S1	20		CONSTANT_WHITE_RGB
+GSE198353	spleen_rep_1	registered pixels	registered	RELATIVE_ONLY	S2	61		CONSTANT_WHITE_RGB
+GSE198353	spleen_rep_1	registered pixels	registered	RELATIVE_ONLY	S3	205		CONSTANT_WHITE_RGB
+GSE198353	spleen_rep_2	registered pixels	registered	RELATIVE_ONLY	S1	20		CONSTANT_WHITE_RGB
+GSE198353	spleen_rep_2	registered pixels	registered	RELATIVE_ONLY	S2	61		CONSTANT_WHITE_RGB
+GSE198353	spleen_rep_2	registered pixels	registered	RELATIVE_ONLY	S3	205		CONSTANT_WHITE_RGB
+GSE263333	ME13_20um	registered pixels	registered	RELATIVE_ONLY	S1	10		CONSTANT_BLACK_RGB
+GSE263333	ME13_20um	registered pixels	registered	RELATIVE_ONLY	S2	29		CONSTANT_BLACK_RGB
+GSE263333	ME13_20um	registered pixels	registered	RELATIVE_ONLY	S3	98		CONSTANT_BLACK_RGB
+GSE263333	5M_20um	registered pixels	registered	RELATIVE_ONLY	S1	10		CONSTANT_BLACK_RGB
+GSE263333	5M_20um	registered pixels	registered	RELATIVE_ONLY	S2	30		CONSTANT_BLACK_RGB
+GSE263333	5M_20um	registered pixels	registered	RELATIVE_ONLY	S3	99		CONSTANT_BLACK_RGB

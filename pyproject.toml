@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hith"
+version = "5.0.0"
+description = "Spatial Protein Prediction via Hierarchical Fusion of Transcriptomics and Histology"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy>=1.11", "scikit-learn", "torch", "h5py", "Pillow"]
+
+[project.optional-dependencies]
+images = ["torchvision", "timm", "numcodecs", "openslide-python"]
+analysis = ["pyarrow", "matplotlib", "scikit-image", "pymupdf"]
+[tool.setuptools.packages.find]
+include = ["hith*", "benchmarks*", "analysis*", "visualization*", "experiments*"]
