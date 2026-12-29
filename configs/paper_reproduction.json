@@ -1,0 +1,71 @@
+{
+  "training": {
+    "MLP": {
+      "epochs": 28,
+      "batch": 1024,
+      "lr": 0.0001,
+      "weight_decay": 0.0005,
+      "grad_clip": 1
+    },
+    "SK": {
+      "n_components": 256,
+      "gamma_multiplier": 1.0,
+      "alpha": 0.1
+    },
+    "head": {
+      "max_epochs": 40,
+      "patience": 4,
+      "minimum_epochs": 6,
+      "batch": 256,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "grad_clip": 5
+    }
+  },
+  "seed": 23,
+  "device": "cpu",
+  "selection_start": 1,
+  "ablations": [
+    "F000",
+    "F001",
+    "F010",
+    "F011",
+    "F100",
+    "F101",
+    "F110",
+    "F111"
+  ],
+  "input": {
+    "library": 10000,
+    "HVG": 2000,
+    "RNA": 128,
+    "iterations": 4,
+    "scales": [
+      1,
+      3,
+      10
+    ],
+    "resize": 224,
+    "CTransPath": 32,
+    "HOptimus0": 32
+  },
+  "fusion": {
+    "width": 32,
+    "inject": 0.25,
+    "SSR": 0.02,
+    "temperature": 0.15,
+    "contrastive": 0.025,
+    "positions": 96,
+    "neighbours": 8,
+    "similarity_limit": 0.9,
+    "cap_quantile": 0.95,
+    "cap_min": 0.05
+  },
+  "images": "frozen registered views and historical per-section padding",
+  "baseline_fov_um": {
+    "HIPI": 128.1885,
+    "MIPHEI": 112,
+    "HistoPlexer": 256,
+    "Hist2Prot": 128.1885
+  }
+}

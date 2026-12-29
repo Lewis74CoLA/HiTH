@@ -1,0 +1,5 @@
+endpoint	eligible_graph_tasks	finite_tasks	sections	finite_task_section_protein_atoms
+Abs_Moran_error	999	999	63	67807
+Abs_Geary_error	999	999	63	67807
+Hotspot_IoU10	999	989	63	66850
+Hotspot_IoU20	999	997	63	67376

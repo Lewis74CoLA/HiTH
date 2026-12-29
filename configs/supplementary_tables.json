@@ -1,0 +1,12 @@
+{
+  "inputs": "examples",
+  "tasks": "manifests/tasks.tsv",
+  "rna": ["F111", "DGAT", "scLinear", "DPAS-Graph", "cTP-net", "sciPENN", "NicheTrans", "STProtein"],
+  "image": ["F111", "HISTOLOGY_ONLY", "HIPI", "MIPHEI-ViT", "HistoPlexer-SpotWS", "Hist2Prot-SpotWS"],
+  "spatial": ["Abs_Moran_error","Abs_Geary_error","Hotspot_IoU10","Hotspot_IoU20"],
+  "routes": ["H18","H19","H20","H05","H06","H09","H10","M02","M03"],
+  "tonsil_same_donor": "H18",
+  "channels": ["two_arm_RNA_ONLY","two_arm_JOINT","three_arm_RNA_ONLY","three_arm_JOINT"],
+  "families": ["Unified","A1","B1","A2","B2","B3-S","B3-R","Total"],
+  "split_names": ["Within-section spatial cross-validation","Within-dataset multisection spatial cross-validation","Cross-dataset spatial cross-validation","Within-dataset whole-section holdout","Cross-dataset whole-section holdout","Cross-dataset tissue holdout (strict)","Cross-dataset tissue holdout (relaxed)","Total"]
+}

@@ -1,0 +1,5 @@
+Comparison	Candidate	Comparator
+1	HiTH with IDW-based residual interpolation	HiTH without additional measurements
+2	HiTH with KNN-based residual interpolation	HiTH without additional measurements
+3	HiTH with IDW-based residual interpolation	IDW alone
+4	HiTH with KNN-based residual interpolation	KNN alone

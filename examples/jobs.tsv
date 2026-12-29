@@ -1,0 +1,3 @@
+command	input	output	mode	checkpoint	seed	arm
+train	demo/source.npz	demo/batch.pt	counts		23	F111
+predict	demo/query.npz	demo/batch.npz	counts	demo/batch.pt		

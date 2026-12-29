@@ -1,0 +1,41 @@
+figure	panel	key	PDF_page	entry
+Fig. 1	a	1a	3	Original artwork and study design
+Fig. 1	b	1b	3	Original artwork and study design
+Fig. 1	c	1c	3	Original artwork and study design
+Fig. 2	a	2a	4	visualization.comparisons
+Fig. 2	b	2b	4	visualization.comparisons
+Fig. 2	c	2c	4	visualization.comparisons
+Fig. 2	d	2d	4	visualization.results
+Fig. 2	e	2e	4	visualization.results
+Fig. 2	f	2f	4	visualization/render.sh with external images and artwork
+Fig. 3	a	3a	6	visualization.comparisons
+Fig. 3	b	3b	6	visualization.results
+Fig. 3	c	3c	6	visualization.results
+Fig. 3	d	3d	6	visualization.results
+Fig. 3	e	3e	6	visualization/render.sh with external images and artwork
+Fig. 4	a	4a	7	visualization.results
+Fig. 4	b	4b	7	visualization.results
+Fig. 4	c	4c	7	visualization.results
+Fig. 4	d	4d	7	visualization.results
+Fig. 4	e	4e	7	visualization/render.sh with external images and artwork
+Fig. 5	a	5a	8	Original artwork and study design
+Fig. 5	b	5b	8	visualization/render.sh with external images and artwork
+Fig. 5	c	5c	8	visualization.results
+Fig. 5	d	5d	8	visualization/render.sh with external images and artwork
+Fig. 5	e	5e	8	visualization.results
+Fig. 5	f	5f	8	visualization.results
+Fig. S1	a	S1a	14	visualization.supplement_one
+Fig. S1	b	S1b	14	visualization.supplement_one
+Fig. S1	c	S1c	14	visualization.supplement_one
+Fig. S1	d	S1d	14	visualization.supplement_one
+Fig. S1	e	S1e	14	visualization.supplement_one
+Fig. S2	a	S2a	15	visualization.supplement_two
+Fig. S2	b	S2b	15	visualization.supplement_two
+Fig. S2	c	S2c	15	visualization.supplement_two
+Fig. S2	d	S2d	16	visualization.supplement_two
+Fig. S2	e	S2e	16	visualization.supplement_two
+Fig. S2	f	S2f	16	visualization.supplement_two
+Fig. S2	g	S2g	16	visualization.supplement_two
+Fig. S3	a	S3a	17	visualization.supplement_three
+Fig. S3	b	S3b	17	visualization.supplement_three
+Fig. S3	c	S3c	17	visualization.supplement_three

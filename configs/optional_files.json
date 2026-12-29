@@ -1,0 +1,14 @@
+{
+  "registration": {
+    "manifests/raw.json.gz": "10dfce3bae1120751e43b172da12f25e182410915d179a5ba34047c0cdf9fc18",
+    "manifests/domains.json.gz": "28718b0be627350dea429007947d4b747ab78c59c1142736b4ba16fdb7096ab4"
+  },
+  "hipi": {
+    "benchmarks/histology/hipi.py": "a1e0cf77181c28d3eea6715699717ca74de0a271cd5780e001b04de55caba39d"
+  },
+  "ctpnet": {
+    "benchmarks/rna/adapters/ctpnet.py": "51c3cb3361167fad011a33f1798082e771db48b02318ad034902cf5a7b2f4c4f",
+    "benchmarks/rna/adapters/ctpnet_optimized.py": "c009e715f03e0ef48b8cdb2e047410016b55aec6bf9c389e651b62ec5b03f5b6",
+    "benchmarks/rna/adapters/ctpnet_zero_safe.py": "171dc186817664f905263387505279b6687f2a4a8c4e5ef91ad7f17b2423e11f"
+  }
+}

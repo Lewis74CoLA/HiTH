@@ -1,0 +1,121 @@
+route	source_form	branch	triple_arm	M2_vs_M0	M2_vs_M1	metric	panel	tissue	source	target	source_selection	input_modality	schedule	route_label	label	order
+H18	HUMAN	RNA_ONLY	M2	0.00153962149814	0.00221825364899	PCC	a	Tonsil	B1	A1		RNA-only		B1 → A1	RNA-only · B1 → A1	40
+H18	HUMAN	RNA_ONLY	M2	0.0021853750355	0.00291601450349	Spearman	a	Tonsil	B1	A1		RNA-only		B1 → A1	RNA-only · B1 → A1	40
+H18	HUMAN	RNA_ONLY	M2	0.000179570085664	0.000446552954612	MAE	a	Tonsil	B1	A1		RNA-only		B1 → A1	RNA-only · B1 → A1	40
+H18	HUMAN	RNA_ONLY	M2	0.000144125548289	0.00039528186399	RMSE	a	Tonsil	B1	A1		RNA-only		B1 → A1	RNA-only · B1 → A1	40
+H18	HUMAN	JOINT	M2	0.00067849208582	0.000717612918429	PCC	a	Tonsil	B1	A1		Joint		B1 → A1	Joint · B1 → A1	41
+H18	HUMAN	JOINT	M2	0.00115873778913	0.00116586297297	Spearman	a	Tonsil	B1	A1		Joint		B1 → A1	Joint · B1 → A1	41
+H18	HUMAN	JOINT	M2	4.19556605646e-05	3.38027059066e-05	MAE	a	Tonsil	B1	A1		Joint		B1 → A1	Joint · B1 → A1	41
+H18	HUMAN	JOINT	M2	6.0157788306e-05	5.75258409502e-05	RMSE	a	Tonsil	B1	A1		Joint		B1 → A1	Joint · B1 → A1	41
+H19	HUMAN	RNA_ONLY	M2	0.00246567002355	0.00261523691106	PCC	b	Tonsil	A1+B1	D1		RNA-only		A1+B1 → D1	RNA-only · A1+B1 → D1	140
+H19	HUMAN	RNA_ONLY	M2	0.00315444541585	0.00341224141225	Spearman	b	Tonsil	A1+B1	D1		RNA-only		A1+B1 → D1	RNA-only · A1+B1 → D1	140
+H19	HUMAN	RNA_ONLY	M2	-0.000320480229386	-0.000134832174737	MAE	b	Tonsil	A1+B1	D1		RNA-only		A1+B1 → D1	RNA-only · A1+B1 → D1	140
+H19	HUMAN	RNA_ONLY	M2	-0.000254999723764	-0.000142704304894	RMSE	b	Tonsil	A1+B1	D1		RNA-only		A1+B1 → D1	RNA-only · A1+B1 → D1	140
+H19	HUMAN	JOINT	M2	-0.000146346874518	-0.000374881135668	PCC	b	Tonsil	A1+B1	D1		Joint		A1+B1 → D1	Joint · A1+B1 → D1	141
+H19	HUMAN	JOINT	M2	0.000662223580414	0.000752789545171	Spearman	b	Tonsil	A1+B1	D1		Joint		A1+B1 → D1	Joint · A1+B1 → D1	141
+H19	HUMAN	JOINT	M2	-0.000380558789483	-0.000399973706611	MAE	b	Tonsil	A1+B1	D1		Joint		A1+B1 → D1	Joint · A1+B1 → D1	141
+H19	HUMAN	JOINT	M2	-0.000556316147317	-0.000636578907477	RMSE	b	Tonsil	A1+B1	D1		Joint		A1+B1 → D1	Joint · A1+B1 → D1	141
+H20	HUMAN	RNA_ONLY	M2	0.000225266229273	0.00112284507757	PCC	b	Tonsil	D1	A1+B1		RNA-only		D1 → A1+B1	RNA-only · D1 → A1+B1	240
+H20	HUMAN	RNA_ONLY	M2	0.000415652152778	0.00137718379026	Spearman	b	Tonsil	D1	A1+B1		RNA-only		D1 → A1+B1	RNA-only · D1 → A1+B1	240
+H20	HUMAN	RNA_ONLY	M2	6.9408397608e-05	0.000411638742256	MAE	b	Tonsil	D1	A1+B1		RNA-only		D1 → A1+B1	RNA-only · D1 → A1+B1	240
+H20	HUMAN	RNA_ONLY	M2	4.26848287519e-05	0.000386067304332	RMSE	b	Tonsil	D1	A1+B1		RNA-only		D1 → A1+B1	RNA-only · D1 → A1+B1	240
+H20	HUMAN	JOINT	M2	-0.000892872480602	-0.000901810250631	PCC	b	Tonsil	D1	A1+B1		Joint		D1 → A1+B1	Joint · D1 → A1+B1	241
+H20	HUMAN	JOINT	M2	-0.000697308301619	-0.000810139451573	Spearman	b	Tonsil	D1	A1+B1		Joint		D1 → A1+B1	Joint · D1 → A1+B1	241
+H20	HUMAN	JOINT	M2	-0.000124141798942	-1.58278272905e-05	MAE	b	Tonsil	D1	A1+B1		Joint		D1 → A1+B1	Joint · D1 → A1+B1	241
+H20	HUMAN	JOINT	M2	-0.000187831207371	-6.82431893147e-05	RMSE	b	Tonsil	D1	A1+B1		Joint		D1 → A1+B1	Joint · D1 → A1+B1	241
+H05	HUMAN	RNA_ONLY	M2	0.0033628632357	0.00464825103573	PCC	c	Liver	Sah73	Sah80		RNA-only		Sah73 → Sah80	RNA-only · Sah73 → Sah80	340
+H05	HUMAN	RNA_ONLY	M2	0.00327213455587	0.00483011544935	Spearman	c	Liver	Sah73	Sah80		RNA-only		Sah73 → Sah80	RNA-only · Sah73 → Sah80	340
+H05	HUMAN	RNA_ONLY	M2	0.000928117976107	0.00138052157451	MAE	c	Liver	Sah73	Sah80		RNA-only		Sah73 → Sah80	RNA-only · Sah73 → Sah80	340
+H05	HUMAN	RNA_ONLY	M2	0.00107967119351	0.00153750454777	RMSE	c	Liver	Sah73	Sah80		RNA-only		Sah73 → Sah80	RNA-only · Sah73 → Sah80	340
+H05	HUMAN	JOINT	M2	0.000859814594737	0.00116215916211	PCC	c	Liver	Sah73	Sah80		Joint		Sah73 → Sah80	Joint · Sah73 → Sah80	341
+H05	HUMAN	JOINT	M2	0.000543249226908	0.000780762384004	Spearman	c	Liver	Sah73	Sah80		Joint		Sah73 → Sah80	Joint · Sah73 → Sah80	341
+H05	HUMAN	JOINT	M2	0.000150001114291	0.000407732141995	MAE	c	Liver	Sah73	Sah80		Joint		Sah73 → Sah80	Joint · Sah73 → Sah80	341
+H05	HUMAN	JOINT	M2	0.000108754615782	0.000425555328919	RMSE	c	Liver	Sah73	Sah80		Joint		Sah73 → Sah80	Joint · Sah73 → Sah80	341
+H06	HUMAN	RNA_ONLY	M2	0.00302475899689	0.0046546603095	PCC	c	Liver	Sah80	Sah73		RNA-only		Sah80 → Sah73	RNA-only · Sah80 → Sah73	440
+H06	HUMAN	RNA_ONLY	M2	0.00352566331297	0.00510185140236	Spearman	c	Liver	Sah80	Sah73		RNA-only		Sah80 → Sah73	RNA-only · Sah80 → Sah73	440
+H06	HUMAN	RNA_ONLY	M2	0.000980838854691	0.00151262546523	MAE	c	Liver	Sah80	Sah73		RNA-only		Sah80 → Sah73	RNA-only · Sah80 → Sah73	440
+H06	HUMAN	RNA_ONLY	M2	0.000976434239892	0.0016617690458	RMSE	c	Liver	Sah80	Sah73		RNA-only		Sah80 → Sah73	RNA-only · Sah80 → Sah73	440
+H06	HUMAN	JOINT	M2	0.000429927826702	0.00100673801927	PCC	c	Liver	Sah80	Sah73		Joint		Sah80 → Sah73	Joint · Sah80 → Sah73	441
+H06	HUMAN	JOINT	M2	0.000786178814181	0.00125835582602	Spearman	c	Liver	Sah80	Sah73		Joint		Sah80 → Sah73	Joint · Sah80 → Sah73	441
+H06	HUMAN	JOINT	M2	-0.000207599393267	-0.000168530860051	MAE	c	Liver	Sah80	Sah73		Joint		Sah80 → Sah73	Joint · Sah80 → Sah73	441
+H06	HUMAN	JOINT	M2	-0.00048492515463	-0.000373613690509	RMSE	c	Liver	Sah80	Sah73		Joint		Sah80 → Sah73	Joint · Sah80 → Sah73	441
+H09	HUMAN	RNA_ONLY	M2	0.0030777150702	0.0048532059377	PCC	c	Liver	NAA	AAH		RNA-only		NAA → AAH	RNA-only · NAA → AAH	540
+H09	HUMAN	RNA_ONLY	M2	0.00293439964398	0.00468629722348	Spearman	c	Liver	NAA	AAH		RNA-only		NAA → AAH	RNA-only · NAA → AAH	540
+H09	HUMAN	RNA_ONLY	M2	0.000950205212881	0.0015288033134	MAE	c	Liver	NAA	AAH		RNA-only		NAA → AAH	RNA-only · NAA → AAH	540
+H09	HUMAN	RNA_ONLY	M2	0.00108792796902	0.00173136876613	RMSE	c	Liver	NAA	AAH		RNA-only		NAA → AAH	RNA-only · NAA → AAH	540
+H09	HUMAN	JOINT	M2	0.000716661283962	0.00137453581721	PCC	c	Liver	NAA	AAH		Joint		NAA → AAH	Joint · NAA → AAH	541
+H09	HUMAN	JOINT	M2	0.000731999484528	0.00137055287762	Spearman	c	Liver	NAA	AAH		Joint		NAA → AAH	Joint · NAA → AAH	541
+H09	HUMAN	JOINT	M2	1.28778723904e-05	0.000396252501471	MAE	c	Liver	NAA	AAH		Joint		NAA → AAH	Joint · NAA → AAH	541
+H09	HUMAN	JOINT	M2	-9.45033369779e-05	0.000359292269867	RMSE	c	Liver	NAA	AAH		Joint		NAA → AAH	Joint · NAA → AAH	541
+H10	HUMAN	RNA_ONLY	M2	0.00282265157503	0.0040560561531	PCC	c	Liver	AAH	NAA		RNA-only		AAH → NAA	RNA-only · AAH → NAA	640
+H10	HUMAN	RNA_ONLY	M2	0.00335302273031	0.00478671510374	Spearman	c	Liver	AAH	NAA		RNA-only		AAH → NAA	RNA-only · AAH → NAA	640
+H10	HUMAN	RNA_ONLY	M2	0.00075939306873	0.00116275549011	MAE	c	Liver	AAH	NAA		RNA-only		AAH → NAA	RNA-only · AAH → NAA	640
+H10	HUMAN	RNA_ONLY	M2	0.000860265190768	0.00142022311208	RMSE	c	Liver	AAH	NAA		RNA-only		AAH → NAA	RNA-only · AAH → NAA	640
+H10	HUMAN	JOINT	M2	0.00109233500169	0.00133329214924	PCC	c	Liver	AAH	NAA		Joint		AAH → NAA	Joint · AAH → NAA	641
+H10	HUMAN	JOINT	M2	0.00125187174335	0.0016983530421	Spearman	c	Liver	AAH	NAA		Joint		AAH → NAA	Joint · AAH → NAA	641
+H10	HUMAN	JOINT	M2	2.39081463981e-05	0.000144609868872	MAE	c	Liver	AAH	NAA		Joint		AAH → NAA	Joint · AAH → NAA	641
+H10	HUMAN	JOINT	M2	-3.34605364191e-05	0.000123938905246	RMSE	c	Liver	AAH	NAA		Joint		AAH → NAA	Joint · AAH → NAA	641
+M02	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.000377386437691	0.00477048241303	PCC	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	703
+M02	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.000828080404628	0.0045690724524	Spearman	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	703
+M02	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.00732420374504	0.0399697348062	MAE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	703
+M02	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.00756805846936	0.0445928171274	RMSE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	703
+M02	EXACT_SPLEEN	JOINT	M2-CM	0.0011719042473	0.00409443032179	PCC	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	704
+M02	EXACT_SPLEEN	JOINT	M2-CM	0.00151654091567	0.00313128785943	Spearman	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	704
+M02	EXACT_SPLEEN	JOINT	M2-CM	0.00657003032343	-0.0252989022354	MAE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	704
+M02	EXACT_SPLEEN	JOINT	M2-CM	0.027010523315	-0.00969664992943	RMSE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	704
+M02	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.0047021317895	0.000797008516518	PCC	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	706
+M02	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.00489863518727	-2.59696973816e-05	Spearman	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	706
+M02	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.04690858559	0.00592172317517	MAE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	706
+M02	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.0689168754612	-0.00069256511184	RMSE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	706
+M02	FOUR_TISSUE	JOINT	M2-CM	-0.00239190680749	0.000854272794537	PCC	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	707
+M02	FOUR_TISSUE	JOINT	M2-CM	-0.00175754956548	0.00040745046221	Spearman	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	707
+M02	FOUR_TISSUE	JOINT	M2-CM	-0.0572733230866	-0.0749352343834	MAE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	707
+M02	FOUR_TISSUE	JOINT	M2-CM	-0.0786146139083	-0.098571032834	RMSE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	707
+M02	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.000393684293021	0.00153215695012	PCC	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	723
+M02	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.000725641998796	0.00136035922927	Spearman	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	723
+M02	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.00688404985646	-0.00179024878562	MAE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	723
+M02	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.00456615696126	0.00317139803091	RMSE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 1	RNA-only · Spleen-only → Spleen section 1	723
+M02	EXACT_SPLEEN	JOINT	M2-UEM	0.00104497251135	0.0023429812211	PCC	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	724
+M02	EXACT_SPLEEN	JOINT	M2-UEM	0.00128834451104	0.00136628895749	Spearman	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	724
+M02	EXACT_SPLEEN	JOINT	M2-UEM	0.0105407328668	-0.0101832774099	MAE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	724
+M02	EXACT_SPLEEN	JOINT	M2-UEM	0.0315581477155	0.0021233160936	RMSE	d	Mouse	Spleen-only	Spleen section 1	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 1	Joint · Spleen-only → Spleen section 1	724
+M02	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.0047021317895	0.000796867996656	PCC	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	726
+M02	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.00489863518727	-2.79202374145e-05	Spearman	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	726
+M02	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.04690858559	0.00589082233126	MAE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	726
+M02	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.0689168754612	-0.000724961491258	RMSE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 1	RNA-only · Four-tissue → Spleen section 1	726
+M02	FOUR_TISSUE	JOINT	M2-UEM	-0.00239190680749	0.000854272794537	PCC	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	727
+M02	FOUR_TISSUE	JOINT	M2-UEM	-0.00175754956548	0.00040745046221	Spearman	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	727
+M02	FOUR_TISSUE	JOINT	M2-UEM	-0.0572733230866	-0.0749352343834	MAE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	727
+M02	FOUR_TISSUE	JOINT	M2-UEM	-0.0786146139083	-0.098571032834	RMSE	d	Mouse	Four-tissue	Spleen section 1	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 1	Joint · Four-tissue → Spleen section 1	727
+M03	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.00050944760893	0.00284808578448	PCC	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	803
+M03	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.000616362034225	0.00254852459937	Spearman	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	803
+M03	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.00460035963828	0.0370620208428	MAE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	803
+M03	EXACT_SPLEEN	RNA_ONLY	M2-CM	0.00962229583582	0.0253238077482	RMSE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Compute-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	803
+M03	EXACT_SPLEEN	JOINT	M2-CM	-0.000116882947701	0.00133478166288	PCC	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	804
+M03	EXACT_SPLEEN	JOINT	M2-CM	-0.000354909992907	0.000520531016419	Spearman	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	804
+M03	EXACT_SPLEEN	JOINT	M2-CM	0.0182751500535	0.0393408575691	MAE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	804
+M03	EXACT_SPLEEN	JOINT	M2-CM	0.0195388777435	0.036515437433	RMSE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Compute-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	804
+M03	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.00292533342388	-0.000201418015305	PCC	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	806
+M03	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.00287181595658	-0.000337195013289	Spearman	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	806
+M03	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.0212709356938	0.0187741394092	MAE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	806
+M03	FOUR_TISSUE	RNA_ONLY	M2-CM	-0.025361779857	0.0037461188249	RMSE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Compute-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	806
+M03	FOUR_TISSUE	JOINT	M2-CM	-0.00158656289427	0.000838253681561	PCC	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	807
+M03	FOUR_TISSUE	JOINT	M2-CM	-0.00175868935522	0.000314499373896	Spearman	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	807
+M03	FOUR_TISSUE	JOINT	M2-CM	-0.0445598755413	-0.0022432837014	MAE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	807
+M03	FOUR_TISSUE	JOINT	M2-CM	-0.0351072424434	0.00646138580755	RMSE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Compute-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	807
+M03	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.000613449537282	0.00167118423614	PCC	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	823
+M03	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.000854265886024	0.00200401055918	Spearman	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	823
+M03	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.0182122375979	0.0399155115328	MAE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	823
+M03	EXACT_SPLEEN	RNA_ONLY	M2-UEM	0.0220542463971	0.0451646338749	RMSE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	RNA-only	Unique-exposure-matched	Spleen-only → Spleen section 2	RNA-only · Spleen-only → Spleen section 2	823
+M03	EXACT_SPLEEN	JOINT	M2-UEM	-0.000292252094869	-2.46983808209e-05	PCC	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	824
+M03	EXACT_SPLEEN	JOINT	M2-UEM	-0.0001955802394	2.60407262982e-05	Spearman	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	824
+M03	EXACT_SPLEEN	JOINT	M2-UEM	0.0120230776231	0.0117283325767	MAE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	824
+M03	EXACT_SPLEEN	JOINT	M2-UEM	0.00683287151685	0.00245696184173	RMSE	d	Mouse	Spleen-only	Spleen section 2	Spleen-only	Joint	Unique-exposure-matched	Spleen-only → Spleen section 2	Joint · Spleen-only → Spleen section 2	824
+M03	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.00292533342388	-0.000201432030231	PCC	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	826
+M03	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.00287181595658	-0.000336896014303	Spearman	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	826
+M03	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.0212709356938	0.0187722462381	MAE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	826
+M03	FOUR_TISSUE	RNA_ONLY	M2-UEM	-0.025361779857	0.00374405336836	RMSE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	RNA-only	Unique-exposure-matched	Four-tissue → Spleen section 2	RNA-only · Four-tissue → Spleen section 2	826
+M03	FOUR_TISSUE	JOINT	M2-UEM	-0.00158656289427	0.000838253681561	PCC	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	827
+M03	FOUR_TISSUE	JOINT	M2-UEM	-0.00175868935522	0.000314499373896	Spearman	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	827
+M03	FOUR_TISSUE	JOINT	M2-UEM	-0.0445598755413	-0.0022432837014	MAE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	827
+M03	FOUR_TISSUE	JOINT	M2-UEM	-0.0351072424434	0.00646138580755	RMSE	d	Mouse	Four-tissue	Spleen section 2	Four-tissue	Joint	Unique-exposure-matched	Four-tissue → Spleen section 2	Joint · Four-tissue → Spleen section 2	827

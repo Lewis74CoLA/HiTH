@@ -1,0 +1,402 @@
+[
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "visium_cytAssist_four::glioblastoma",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/visium_cytAssist_four/glioblastoma/filtered_feature_bc_matrix.h5",
+    "positions": "raw/visium_cytAssist_four/glioblastoma/tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "visium_cytAssist_four::breast_cancer",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/visium_cytAssist_four/breast_cancer/filtered_feature_bc_matrix.h5",
+    "positions": "raw/visium_cytAssist_four/breast_cancer/tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789215_HCC22-088-P6-S1",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789215_HCC22-088-P6-S1/GSM8789215_HCC22-088-P6-S1_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789215_HCC22-088-P6-S1/GSM8789215_HCC22-088-P6-S1_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789210_HCC22-088-P4-S2",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789210_HCC22-088-P4-S2/GSM8789210_HCC22-088-P4-S2_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789210_HCC22-088-P4-S2/GSM8789210_HCC22-088-P4-S2_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::LCMB-tcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/LCMB-tcx/GSM8185217_B3_matrix.mtx.gz",
+    "features": "raw/GSE263079/LCMB-tcx/GSM8185217_B3_features.tsv.gz",
+    "barcodes": "raw/GSE263079/LCMB-tcx/GSM8185217_B3_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/LCMB-tcx/GSM8185217_B3_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789206_HCC22-088-P2-S2",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789206_HCC22-088-P2-S2/GSM8789206_HCC22-088-P2-S2_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789206_HCC22-088-P2-S2/GSM8789206_HCC22-088-P2-S2_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD1-fcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD1-fcx/GSM8675580_A14-193_A1_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD1-fcx/GSM8675580_A14-193_A1_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD1-fcx/GSM8675580_A14-193_A1_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD1-fcx/GSM8675580_A14-193_A1_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "visium_cytAssist_four::tonsil_add",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/visium_cytAssist_four/tonsil_add/filtered_feature_bc_matrix.h5",
+    "positions": "raw/visium_cytAssist_four/tonsil_add/tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::LCMB-fcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/LCMB-fcx/GSM8185216_B1_matrix.mtx.gz",
+    "features": "raw/GSE263079/LCMB-fcx/GSM8185216_B1_features.tsv.gz",
+    "barcodes": "raw/GSE263079/LCMB-fcx/GSM8185216_B1_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/LCMB-fcx/GSM8185216_B1_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE278662::N126",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE278662/N126/GSE278662_N126_matrix.mtx",
+    "features": "raw/GSE278662/N126/GSE278662_N126_features.tsv",
+    "barcodes": "raw/GSE278662/N126/GSE278662_N126_barcodes.tsv",
+    "positions": "raw/GSE278662/N126/GSE278662_N126_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD2-fcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD2-fcx/GSM8675576_Cohort8-B_A11-170_1_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD2-fcx/GSM8675576_Cohort8-B_A11-170_1_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD2-fcx/GSM8675576_Cohort8-B_A11-170_1_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD2-fcx/GSM8675576_Cohort8-B_A11-170_1_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789205_HCC22-088-P2-S1",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789205_HCC22-088-P2-S1/GSM8789205_HCC22-088-P2-S1_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789205_HCC22-088-P2-S1/GSM8789205_HCC22-088-P2-S1_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE322883::T06",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE322883/T06/GSM9560414_T06_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE322883/T06/GSM9560414_T06_spatial_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789204_HCC22-088-P1-S2",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789204_HCC22-088-P1-S2/GSM8789204_HCC22-088-P1-S2_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789204_HCC22-088-P1-S2/GSM8789204_HCC22-088-P1-S2_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "visium_cytAssist_four::tonsil",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/visium_cytAssist_four/tonsil/filtered_feature_bc_matrix.h5",
+    "positions": "raw/visium_cytAssist_four/tonsil/tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789207_HCC22-088-P3-S1_A",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789207_HCC22-088-P3-S1_A/GSM8789207_HCC22-088-P3-S1_A_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789207_HCC22-088-P3-S1_A/GSM8789207_HCC22-088-P3-S1_A_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789209_HCC22-088-P4-S1",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789209_HCC22-088-P4-S1/GSM8789209_HCC22-088-P4-S1_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789209_HCC22-088-P4-S1/GSM8789209_HCC22-088-P4-S1_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD3-tcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD3-tcx/GSM8185213_A3_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD3-tcx/GSM8185213_A3_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD3-tcx/GSM8185213_A3_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD3-tcx/GSM8185213_A3_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789208_HCC22-088-P3-S2",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789208_HCC22-088-P3-S2/GSM8789208_HCC22-088-P3-S2_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789208_HCC22-088-P3-S2/GSM8789208_HCC22-088-P3-S2_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE322883::T01",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE322883/T01/GSM9560412_T01_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE322883/T01/GSM9560412_T01_spatial_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD1-hipp",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD1-hipp/GSM8675583_Cohort8-A_A14-193-9_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD1-hipp/GSM8675583_Cohort8-A_A14-193-9_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD1-hipp/GSM8675583_Cohort8-A_A14-193-9_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD1-hipp/GSM8675583_Cohort8-A_A14-193-9_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789212_HCC22-088-P5-S1",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789212_HCC22-088-P5-S1/GSM8789212_HCC22-088-P5-S1_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789212_HCC22-088-P5-S1/GSM8789212_HCC22-088-P5-S1_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD3-fcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD3-fcx/GSM8185212_A1_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD3-fcx/GSM8185212_A1_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD3-fcx/GSM8185212_A1_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD3-fcx/GSM8185212_A1_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD1-pcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD1-pcx/GSM8675582_Cohort8-A_A14-193-4_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD1-pcx/GSM8675582_Cohort8-A_A14-193-4_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD1-pcx/GSM8675582_Cohort8-A_A14-193-4_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD1-pcx/GSM8675582_Cohort8-A_A14-193-4_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE278662::Sah73",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE278662/Sah73/GSE278662_Sah73_matrix.mtx",
+    "features": "raw/GSE278662/Sah73/GSE278662_Sah73_features.tsv",
+    "barcodes": "raw/GSE278662/Sah73/GSE278662_Sah73_barcodes.tsv",
+    "positions": "raw/GSE278662/Sah73/GSE278662_Sah73_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::LCMB-hipp",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/LCMB-hipp/GSM8185219_B9_matrix.mtx.gz",
+    "features": "raw/GSE263079/LCMB-hipp/GSM8185219_B9_features.tsv.gz",
+    "barcodes": "raw/GSE263079/LCMB-hipp/GSM8185219_B9_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/LCMB-hipp/GSM8185219_B9_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE278662::Sah80",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE278662/Sah80/GSE278662_Sah80_matrix.mtx",
+    "features": "raw/GSE278662/Sah80/GSE278662_Sah80_features.tsv",
+    "barcodes": "raw/GSE278662/Sah80/GSE278662_Sah80_barcodes.tsv",
+    "positions": "raw/GSE278662/Sah80/GSE278662_Sah80_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD3-pcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD3-pcx/GSM8185214_A4_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD3-pcx/GSM8185214_A4_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD3-pcx/GSM8185214_A4_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD3-pcx/GSM8185214_A4_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789214_HCC22-088-P5-S2_F_rep",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789214_HCC22-088-P5-S2_F_rep/GSM8789214_HCC22-088-P5-S2_F_rep_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789214_HCC22-088-P5-S2_F_rep/GSM8789214_HCC22-088-P5-S2_F_rep_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::LCMB-pcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/LCMB-pcx/GSM8185218_B4_matrix.mtx.gz",
+    "features": "raw/GSE263079/LCMB-pcx/GSM8185218_B4_features.tsv.gz",
+    "barcodes": "raw/GSE263079/LCMB-pcx/GSM8185218_B4_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/LCMB-pcx/GSM8185218_B4_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789211_HCC22-088-P4-S2_1i_rep",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789211_HCC22-088-P4-S2_1i_rep/GSM8789211_HCC22-088-P4-S2_1i_rep_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789211_HCC22-088-P4-S2_1i_rep/GSM8789211_HCC22-088-P4-S2_1i_rep_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD1-tcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD1-tcx/GSM8675581_Cohort8-A_A14-193-3_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD1-tcx/GSM8675581_Cohort8-A_A14-193-3_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD1-tcx/GSM8675581_Cohort8-A_A14-193-3_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD1-tcx/GSM8675581_Cohort8-A_A14-193-3_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD3-hipp",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD3-hipp/GSM8185215_A9_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD3-hipp/GSM8185215_A9_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD3-hipp/GSM8185215_A9_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD3-hipp/GSM8185215_A9_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE278662::N123",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE278662/N123/GSE278662_N123_matrix.mtx",
+    "features": "raw/GSE278662/N123/GSE278662_N123_features.tsv",
+    "barcodes": "raw/GSE278662/N123/GSE278662_N123_barcodes.tsv",
+    "positions": "raw/GSE278662/N123/GSE278662_N123_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789213_HCC22-088-P5-S2",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789213_HCC22-088-P5-S2/GSM8789213_HCC22-088-P5-S2_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789213_HCC22-088-P5-S2/GSM8789213_HCC22-088-P5-S2_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD2-hipp",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD2-hipp/GSM8675579_Cohort8-B_A11-170_9_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD2-hipp/GSM8675579_Cohort8-B_A11-170_9_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD2-hipp/GSM8675579_Cohort8-B_A11-170_9_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD2-hipp/GSM8675579_Cohort8-B_A11-170_9_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE322883::T04",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE322883/T04/GSM9560413_T04_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE322883/T04/GSM9560413_T04_spatial_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE289326::GSM8789216_HCC22-088-P6-S2_D",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE289326/GSM8789216_HCC22-088-P6-S2_D/GSM8789216_HCC22-088-P6-S2_D_filtered_feature_bc_matrix.h5",
+    "positions": "raw/GSE289326/GSM8789216_HCC22-088-P6-S2_D/GSM8789216_HCC22-088-P6-S2_D_tissue_positions.csv"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD2-tcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD2-tcx/GSM8675577_Cohort8-B_A11-170_3_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD2-tcx/GSM8675577_Cohort8-B_A11-170_3_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD2-tcx/GSM8675577_Cohort8-B_A11-170_3_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD2-tcx/GSM8675577_Cohort8-B_A11-170_3_tissue_positions.csv.gz"
+  },
+  {
+    "format": "visium",
+    "platform": "Visium",
+    "section": "GSE263079::nAD2-pcx",
+    "paper_rows": true,
+    "paper_registration": true,
+    "matrix": "raw/GSE263079/nAD2-pcx/GSM8675578_Cohort8-B_A11-170_4_matrix.mtx.gz",
+    "features": "raw/GSE263079/nAD2-pcx/GSM8675578_Cohort8-B_A11-170_4_features.tsv.gz",
+    "barcodes": "raw/GSE263079/nAD2-pcx/GSM8675578_Cohort8-B_A11-170_4_barcodes.tsv.gz",
+    "positions": "raw/GSE263079/nAD2-pcx/GSM8675578_Cohort8-B_A11-170_4_tissue_positions.csv.gz"
+  }
+]

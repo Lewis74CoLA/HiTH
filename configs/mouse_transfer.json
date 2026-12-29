@@ -1,0 +1,18 @@
+{
+  "reference_full_source_train_rows": {
+    "M02": 5342,
+    "M03": 5335
+  },
+  "excluded_outer_units": [
+    "MOU-344-d0975dda5a929ab5",
+    "MOU-356-2b65e7d08c6fea2a",
+    "MOU-368-3be03fe53026df3b",
+    "MOU-369-3f93065ff0afec06"
+  ],
+  "regimes": {
+    "COMPUTE_MATCHED": "same source optimizer-step opportunity per epoch as original four-tissue source",
+    "UNIQUE_EXPOSURE_MATCHED": "same expected per-spleen-observation exposure as original four-tissue source"
+  },
+  "disease_contract": "NORMAL_WT_UNTREATED_TO_NORMAL",
+  "outer_exclusion_policy": "exclude any outer whose Target-T/V member is the exact source section; preserve frozen T/V/E"
+}
